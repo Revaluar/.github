@@ -1,7 +1,9 @@
 <p>
   <picture>
-    <source media="(max-width: 600px)" srcset="images/banner-phone.png">
-    <img src="images/banner.png" width="100%" alt="Revaluar. We build custom software, websites and booking systems.">
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="images/banner-phone.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="images/banner.png">
+    <source media="(max-width: 600px)" srcset="images/banner-phone.svg">
+    <img src="images/banner.svg" width="100%" alt="Revaluar. We build custom software, websites and booking systems.">
   </picture>
 </p>
 
